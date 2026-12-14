@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bitaxe Gamma 601 with Upgraded Heatsink and Fan — SoloMinerClinic</title>
+<meta name="description" content="The Bitaxe Gamma 601 runs quietly with its upgraded heatsink and fan. A power supply (PSU) and a two-piece stand are included. $60 plus $10 shipping."/>
+<meta property="og:title" content="Bitaxe Gamma 601 with Upgraded Heatsink and Fan — $60"/>
+<meta property="og:description" content="The Bitaxe Gamma 601 runs quietly with its upgraded heatsink and fan. A power supply (PSU) and a two-piece stand are included. $60 plus $10 shipping."/>
+<meta property="og:image" content="https://i.imgur.com/9f2Q6ea.jpeg"/>
+<meta property="og:image:alt" content="Front view of the Bitaxe Gamma 601 with its upgraded fan and gold heatsink"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/png" href="/favicon.png">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #F7931A;
+      --orange-glow: rgba(247,147,26,0.15);
+      --dark: #0D0D0D;
+      --card: #161616;
+      --card2: #1E1E1E;
+      --border: rgba(255,255,255,0.08);
+      --border-orange: rgba(247,147,26,0.3);
+      --text: #F0F0F0;
+      --muted: #888;
+      --white: #FFFFFF;
+    }
+
+    body { font-family: 'Inter', sans-serif; background: var(--dark); color: var(--text); }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(13,13,13,0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-title { text-align: center; padding: 1.1rem 2rem 0.6rem; border-bottom: 1px solid var(--border); }
+    .header-title a {
+      font-family: 'Space Mono', monospace; font-size: 1.55rem; font-weight: 700;
+      color: var(--orange); text-decoration: none; letter-spacing: 0.04em;
+    }
+    nav { display: flex; justify-content: center; align-items: center; padding: 0.6rem 2rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; justify-content: center; }
+    nav a { text-decoration: none; color: var(--muted); font-size: 0.82rem; transition: color 0.2s; }
+    nav a:hover { color: var(--text); }
+    .nav-available { color: var(--orange) !important; position: relative; }
+    .nav-available::after { content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px; background: var(--orange); opacity: 0.5; }
+    .nav-available:hover { color: #ffb347 !important; }
+    .nav-cta { background: var(--orange); color: var(--dark) !important; padding: 0.45rem 1rem; font-size: 0.8rem; font-weight: 600; border-radius: 4px; }
+    .nav-cta:hover { opacity: 0.88; }
+
+    /* Layout */
+    .listing-wrap { max-width: 960px; margin: 0 auto; padding: 2rem 2rem 5rem; }
+    .listing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; align-items: start; margin-top: 2rem; }
+
+    /* Image panel */
+    .listing-img-wrap {
+      position: relative;
+    }
+    .listing-img-main {
+      display: block; padding: 0; touch-action: pan-y pinch-zoom;
+      width: 100%; aspect-ratio: 1 / 1; overflow: hidden;
+      border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card2); cursor: zoom-in;
+    }
+    .listing-img-main img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center;
+      display: block; transition: transform 0.4s ease;
+    }
+    .listing-img-main:hover img { transform: scale(1.04); }
+
+    .photo-count {
+      position: absolute; right: 10px; bottom: 10px; pointer-events: none;
+      color: #fff; background: rgba(0,0,0,0.65); border-radius: 5px;
+      font: 0.75rem 'Space Mono', monospace; padding: 0.25rem 0.55rem;
+    }
+    :focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+    /* Arrows */
+    .img-arrow {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgba(0,0,0,0.55); border: 1px solid var(--border);
+      color: #fff; font-size: 1.4rem; line-height: 1;
+      padding: 0.5rem 0.7rem; border-radius: 6px; cursor: pointer;
+      z-index: 2; transition: background 0.2s; user-select: none;
+      -webkit-user-select: none;
+    }
+    .img-arrow:hover { background: rgba(0,0,0,0.8); }
+    .img-arrow.left  { left:  8px; }
+    .img-arrow.right { right: 8px; }
+
+    /* Lightbox */
+    #lightbox {
+      position: fixed; inset: 0; width: 100%; height: 100%; max-width: none;
+      max-height: none; margin: 0; border: 0; padding: 0;
+      background: rgba(0,0,0,0.88); backdrop-filter: blur(6px);
+      align-items: center; justify-content: center; cursor: zoom-out;
+    }
+    #lightbox[open] { display: flex; }
+    #lightbox img {
+      max-width: 90vw; max-height: 90vh; border-radius: 8px;
+      box-shadow: 0 8px 48px rgba(0,0,0,0.7); object-fit: contain; cursor: default; touch-action: pan-y pinch-zoom;
+    }
+    #lightbox-close {
+      position: fixed; top: 1.25rem; right: 1.5rem;
+      color: #fff; font-size: 2rem; line-height: 1; cursor: pointer;
+      opacity: 0.7; transition: opacity 0.2s; background: none; border: none;
+    }
+    #lightbox-close:hover { opacity: 1; }
+
+    /* Thumbnails */
+    .listing-thumbs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.45rem; margin-top: 0.75rem; }
+    .listing-thumb {
+      width: 100%; aspect-ratio: 1; padding: 0; border-radius: 6px; border: 2px solid var(--border);
+      overflow: hidden; cursor: pointer; background: var(--card2);
+      transition: border-color 0.2s; flex-shrink: 0;
+    }
+    .listing-thumb.active { border-color: var(--orange); }
+    .listing-thumb:not(.active):hover { border-color: var(--border-orange); }
+    .listing-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Info panel */
+    .listing-info { display: flex; flex-direction: column; gap: 1.25rem; }
+    .listing-eyebrow { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); font-family: 'Space Mono', monospace; }
+    .listing-title { font-size: clamp(1.4rem, 2.8vw, 1.9rem); font-weight: 600; color: var(--white); letter-spacing: -0.02em; line-height: 1.2; }
+    .listing-price { font-family: 'Space Mono', monospace; font-size: 2rem; font-weight: 700; color: var(--orange); }
+    .listing-divider { border: none; border-top: 1px solid var(--border); }
+
+    /* Specs */
+    .listing-specs { display: flex; flex-direction: column; gap: 0.6rem; }
+    .spec-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.85rem; gap: 1rem; }
+    .spec-label { color: var(--muted); white-space: nowrap; }
+    .spec-dots { flex: 1; border-bottom: 1px dotted rgba(255,255,255,0.1); margin: 0 0.5rem; position: relative; top: -3px; }
+    .spec-value { color: var(--text); font-family: 'Space Mono', monospace; font-size: 0.78rem; text-align: right; }
+
+    /* Notes */
+    .listing-notes {
+      background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1rem 1.25rem; font-size: 0.9rem; color: #b9b9b9; line-height: 1.7;
+    }
+    .listing-notes p + p { margin-top: 0.65rem; }
+    .listing-notes strong { color: var(--text); }
+
+    /* CTA */
+    .listing-cta {
+      display: flex;
+      margin-top: 1.75rem;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .listing-cta a {
+      flex: 1;
+      min-width: 140px;
+      padding: 0.85rem 1.5rem;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: opacity 0.2s, transform 0.15s;
+      box-sizing: border-box;
+    }
+
+    .btn-back {
+      background: var(--orange);
+      color: var(--dark);
+    }
+    .btn-back:hover { opacity: 0.88; transform: translateY(-2px); }
+
+    .btn-contact {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .btn-contact:hover { border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+
+    .btn-telegram {
+      background: #229ED9;
+      color: #fff;
+    }
+    .btn-telegram:hover { opacity: 0.88; transform: translateY(-2px); }
+
+    .listing-payment { font-size: 0.75rem; color: var(--muted); font-family: 'Space Mono', monospace; margin-top: 0.25rem; }
+    .listing-payment span { color: var(--orange); }
+
+
+    .listing-price span { font: 500 0.9rem 'Inter', sans-serif; color: #b9b9b9; }
+
+    /* Checkout */
+    .checkout { min-width: 0; width: 100%; }
+    .checkout-fallback {
+      display: block; padding: 0.9rem 1rem; text-align: center; font-weight: 600;
+      border: 1px solid var(--border-orange); border-radius: 6px;
+      text-decoration: none; color: var(--orange); background: var(--orange-glow);
+    }
+    .checkout-fallback[hidden] { display: none; }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--border); padding: 3rem 2rem 2rem; }
+    .footer-inner { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; }
+    .footer-logo { font-family: 'Space Mono', monospace; font-size: 1rem; color: var(--orange); }
+    .footer-brand p { font-size: 0.85rem; color: var(--muted); margin-top: 0.75rem; line-height: 1.7; }
+    .footer-col h4 { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+    .footer-col a { display: block; text-decoration: none; color: var(--muted); font-size: 0.85rem; margin-bottom: 0.5rem; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--text); }
+    .footer-available { color: var(--orange) !important; }
+    .footer-bottom { max-width: 960px; margin: 2rem auto 0; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
+
+    @media (max-width: 830px) {
+      nav { padding: 0.8rem 1rem; }
+      nav ul { column-gap: 1rem; row-gap: 1.1rem; }
+      .listing-grid { gap: 1.75rem; }
+      .listing-wrap { padding: 1rem 1rem 3rem; }
+      .spec-row { gap: 0.4rem; }
+      .spec-dots { margin: 0; }
+    }
+    @media (max-width: 680px) {
+      .header-title { padding: 0.75rem 0.5rem; }
+      .header-title a { font-size: 1.3rem; }
+      .listing-grid { margin-top: 0.5rem; }
+      .listing-thumbs { gap: 0.35rem; }
+      .listing-info { gap: 1rem; }
+      .listing-cta a { min-width: 125px; padding-inline: 0.75rem; }
+      .listing-notes { padding: 0.9rem 1rem; }
+      header { position: static; }
+      .listing-grid { grid-template-columns: 1fr; gap: 1.75rem; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .listing-price { font-size: 1.6rem; }
+    }
+</style>
+
+<script defer
+  src="https://www.paypal.com/sdk/js?client-id=BAAIy6cFNk-B_AaXJkZ5_UyFZvZ6uultk_RkTSBnCrn2O-UmqNG8c2bRVHUKJxdXI_TsZKkdaorm4ubluk&amp;components=hosted-buttons&amp;enable-funding=venmo&amp;currency=USD">
+</script>
+</head>
+<body>
+
+<header>
+<div class="header-title">
+<a href="/">SoloMinerClinic</a>
+</div>
+<nav>
+<ul>
+<li><a href="/#services">Services</a></li>
+<li><a href="/#pricing">Pricing</a></li>
+<li><a href="/#how-it-works">How It Works</a></li>
+<li><a class="nav-available" href="/#inventory">Available Now</a></li>
+<li><a href="/#blog">Blog</a></li>
+<li><a class="nav-cta" href="https://www.reddit.com/u/SoloMinerDoctor/s/g4awIvGQ0A">Contact for Repair</a></li>
+</ul>
+</nav>
+</header>
+
+<main class="listing-wrap">
+  <div class="listing-grid">
+    <section class="listing-images" aria-label="Bitaxe Gamma 601 photos">
+      <div class="listing-img-wrap">
+        <button type="button" class="img-arrow left" aria-label="Previous photo" data-step="-1">&#8249;</button>
+        <button type="button" class="listing-img-main" aria-label="Enlarge selected photo" aria-haspopup="dialog">
+          <img referrerpolicy="no-referrer" id="main-img" alt="Front view of the Bitaxe Gamma 601 with its upgraded fan and gold heatsink" src="https://i.imgur.com/9f2Q6ea.jpeg" fetchpriority="high"/>
+        </button>
+        <button type="button" class="img-arrow right" aria-label="Next photo" data-step="1">&#8250;</button>
+        <span class="photo-count" aria-live="polite" aria-atomic="true">1 / 11</span>
+      </div>
+      <div class="listing-thumbs">
+        <button type="button" class="listing-thumb active" aria-pressed="true" aria-label="Photo 1 of 11. Front view of the Bitaxe Gamma 601 with its upgraded fan and gold heatsink">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/9f2Q6ea.jpeg" alt="Front view of the Bitaxe Gamma 601 with its upgraded fan and gold heatsink" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 2 of 11. Bitaxe Gamma 601 from the side, showing the heatsink and fan mounted on the board">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/EgGb9eg.jpeg" alt="Bitaxe Gamma 601 from the side, showing the heatsink and fan mounted on the board" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 3 of 11. Side view of the cooling assembly and power connector">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/JevieA5.jpeg" alt="Side view of the cooling assembly and power connector" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 4 of 11. Close-up of the gold heatsink fins below the fan">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/XzIaKc8.jpeg" alt="Close-up of the gold heatsink fins below the fan" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 5 of 11. End view of the heatsink, fan cable and connector">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/VEj3nLD.jpeg" alt="End view of the heatsink, fan cable and connector" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 6 of 11. Bitaxe display showing mining pool and difficulty information">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/9yXorC1.jpeg" alt="Bitaxe display showing mining pool and difficulty information" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 7 of 11. Bitaxe display showing Wi-Fi signal and uptime">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/ZQF2Er5.jpeg" alt="Bitaxe display showing Wi-Fi signal and uptime" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 8 of 11. Bitaxe display showing the mining pool host and network details">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/4cwyNKt.jpeg" alt="Bitaxe display showing the mining pool host and network details" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 9 of 11. Bitaxe display showing hashrate, power and temperature">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/WkBUxAs.jpeg" alt="Bitaxe display showing hashrate, power and temperature" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 10 of 11. Assembled black stand for the Bitaxe Gamma 601">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/tnVLyvD.jpeg" alt="Assembled black stand for the Bitaxe Gamma 601" loading="lazy" decoding="async"/>
+        </button>
+        <button type="button" class="listing-thumb" aria-pressed="false" aria-label="Photo 11 of 11. The two pieces of the included stand side by side">
+          <img referrerpolicy="no-referrer" src="https://i.imgur.com/lmSgBLi.jpeg" alt="The two pieces of the included stand side by side" loading="lazy" decoding="async"/>
+        </button>
+      </div>
+    </section>
+
+    <div class="listing-info">
+      <p class="listing-eyebrow">For Sale</p>
+      <h1 class="listing-title">Bitaxe Gamma 601 with Upgraded Heatsink and Fan</h1>
+      <div class="listing-price">$60 <span>+ $10 shipping</span></div>
+      <hr class="listing-divider"/>
+      <div class="listing-specs">
+        <div class="spec-row"><span class="spec-label">Model</span><span class="spec-dots"></span><span class="spec-value">Bitaxe Gamma 601</span></div>
+        <div class="spec-row"><span class="spec-label">Cooling</span><span class="spec-dots"></span><span class="spec-value">Upgraded heatsink and fan</span></div>
+        <div class="spec-row"><span class="spec-label">Power supply</span><span class="spec-dots"></span><span class="spec-value">Included</span></div>
+        <div class="spec-row"><span class="spec-label">Stand</span><span class="spec-dots"></span><span class="spec-value">Two-piece, included</span></div>
+      </div>
+      <hr class="listing-divider"/>
+      <div class="listing-notes">
+        <p>The upgraded heatsink and fan keep this Bitaxe Gamma 601 running quietly. It’s a good fit for a desk or anywhere you’d rather avoid the hum of a fan.</p>
+        <p>The <strong>power supply (PSU)</strong> and <strong>two-piece stand</strong> are included.</p>
+      </div>
+
+      <!-- PayPal hosted checkout for the Bitaxe Gamma 601 -->
+      <div class="checkout">
+        <div id="paypal-container-RKSRSLXTAH9NC"></div>
+        <a class="checkout-fallback" href="https://www.paypal.com/ncp/payment/RKSRSLXTAH9NC" target="_blank" rel="noopener">Buy with PayPal</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="listing-cta">
+    <a class="btn-contact" href="mailto:solominerclinic@gmail.com?subject=Bitaxe%20Gamma%20601%20with%20upgraded%20cooling">Ask a Question</a>
+    <a class="btn-telegram" href="https://t.me/+KiKp5WdILKllNThh" target="_blank" rel="noopener">&#9992; Telegram</a>
+    <a class="btn-back" href="/#inventory">Back</a>
+  </div>
+  <p class="listing-payment" style="margin-top: 0.75rem;"><span>Also accepted</span> &nbsp; Bitcoin · Zelle · Cash App · Other crypto</p>
+</main>
+
+<dialog id="lightbox" aria-label="Enlarged product photo">
+  <button type="button" id="lightbox-close" aria-label="Close enlarged photo" autofocus>&#x2715;</button>
+  <button type="button" class="img-arrow left" aria-label="Previous photo" data-step="-1">&#8249;</button>
+  <img referrerpolicy="no-referrer" id="lightbox-img" alt=""/>
+  <button type="button" class="img-arrow right" aria-label="Next photo" data-step="1">&#8250;</button>
+</dialog>
+
+<footer>
+<div class="footer-inner">
+<div class="footer-brand">
+<div class="footer-logo">SoloMinerClinic</div>
+<p>Expert Bitcoin miner repair for Bitaxe and NerdQAxe open-source miners.</p>
+</div>
+<div class="footer-col">
+<h4>Quick Links</h4>
+<a href="/#services">Services</a>
+<a href="/#pricing">Pricing</a>
+<a href="/#how-it-works">How It Works</a>
+<a href="/#inventory">Inventory</a>
+<a href="/#blog">Blog</a>
+<a class="footer-available" href="/#inventory">Available Now</a>
+</div>
+<div class="footer-col">
+<h4>Contact</h4>
+<a href="mailto:solominerclinic@gmail.com">Email Us</a>
+<a href="https://www.reddit.com/u/SoloMinerDoctor/s/g4awIvGQ0A" rel="noopener" target="_blank">Reddit</a>
+</div>
+</div>
+<div class="footer-bottom">© 2026 Solo Miner Clinic. All rights reserved.</div>
+</footer>
+
+<script>
+  const thumbs = Array.from(document.querySelectorAll('.listing-thumb'));
+  const mainImage = document.getElementById('main-img');
+  const mainButton = document.querySelector('.listing-img-main');
+  const count = document.querySelector('.photo-count');
+  const lightbox = document.getElementById('lightbox');
+  const largeImage = document.getElementById('lightbox-img');
+  let current = 0;
+
+  function showPhoto(index) {
+    current = (index + thumbs.length) % thumbs.length;
+    const selected = thumbs[current].querySelector('img');
+    mainImage.src = selected.src;
+    mainImage.alt = selected.alt;
+    if (lightbox.open) {
+      largeImage.src = selected.src;
+      largeImage.alt = selected.alt;
+    }
+    count.textContent = (current + 1) + ' / ' + thumbs.length;
+    thumbs.forEach((thumb, i) => {
+      thumb.classList.toggle('active', i === current);
+      thumb.setAttribute('aria-pressed', String(i === current));
+    });
+  }
+
+  thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => showPhoto(i)));
+  document.querySelectorAll('[data-step]').forEach(button => {
+    button.addEventListener('click', () => showPhoto(current + Number(button.dataset.step)));
+  });
+  mainButton.addEventListener('click', () => {
+    largeImage.src = mainImage.src;
+    largeImage.alt = mainImage.alt;
+    lightbox.showModal();
+    document.body.style.overflow = 'hidden';
+  });
+  document.getElementById('lightbox-close').addEventListener('click', () => lightbox.close());
+  lightbox.addEventListener('click', event => {
+    if (event.target === lightbox) lightbox.close();
+  });
+  lightbox.addEventListener('close', () => { document.body.style.overflow = ''; });
+  document.addEventListener('keydown', event => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key === 'ArrowLeft') showPhoto(current - 1);
+    if (event.key === 'ArrowRight') showPhoto(current + 1);
+  });
+
+  // Swipe on either the product image or the enlarged photo.
+  [mainButton, largeImage].forEach(area => {
+    let start;
+    area.addEventListener('touchstart', event => {
+      start = event.touches.length === 1 ? event.touches[0] : null;
+    }, {passive: true});
+    area.addEventListener('touchend', event => {
+      if (!start) return;
+      const dx = event.changedTouches[0].clientX - start.clientX;
+      const dy = event.changedTouches[0].clientY - start.clientY;
+      start = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        if (event.cancelable) event.preventDefault();
+        showPhoto(current + (dx < 0 ? 1 : -1));
+      }
+    }, {passive: false});
+  });
+
+  // Keep the direct checkout link available if the PayPal SDK is unavailable.
+  window.addEventListener('DOMContentLoaded', async () => {
+    if (!window.paypal || !window.paypal.HostedButtons) return;
+    try {
+      await paypal.HostedButtons({
+        hostedButtonId: "RKSRSLXTAH9NC",
+      }).render("#paypal-container-RKSRSLXTAH9NC");
+      document.querySelector('.checkout-fallback').hidden = true;
+    } catch (error) {
+      console.warn('PayPal checkout could not load.', error);
+    }
+  });
+</script>
+
+</body>
+</html>
